@@ -75,6 +75,20 @@ footer{background:var(--nav);color:#b9c2de;font-size:12.5px;text-align:center;pa
 @media(max-width:900px){.wrap{grid-template-columns:1fr;padding:22px 12px;gap:22px}.hero h1{font-size:28px}.grid{grid-template-columns:1fr 1fr}.top .tel{display:none}.top img{height:38px}
 .phone{width:100%;border-radius:30px;padding:7px}.screen{height:640px;border-radius:24px}.wah{padding-top:14px}.caps{margin:18px 0}}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.caps{grid-template-columns:1fr 1fr}.cap small{display:none}.hero p.l{font-size:15px}}
+.ic{width:16px;height:16px;vertical-align:-3px;flex:none}.ic.s{width:11px;height:11px;vertical-align:-1px}.ic.g{color:#1a9e5a}
+.cap{display:grid;grid-template-columns:38px 1fr;column-gap:12px;align-items:center}.cap .ci{grid-row:span 2;width:38px;height:38px;border-radius:11px;background:rgba(212,158,10,.16);color:#f3c548;display:flex;align-items:center;justify-content:center}.cap .ci .ic{width:19px;height:19px}
+.vf{width:15px;height:15px;vertical-align:-2px;margin-left:2px}
+.bar button .ic{width:19px;height:19px}
+.tt{display:flex;align-items:center;gap:7px;font-weight:700;color:var(--nav);margin-bottom:4px}.tt .ic{color:var(--or)}.tt.g .ic{color:#1a9e5a}
+.card.rows div{display:flex;gap:8px;align-items:center;padding:2px 0}.card.rows .ic{color:var(--nav);width:14px;height:14px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}.dot.v{background:#1a9e5a}.dot.o{background:#e3a008}.dot.r{background:#d64545}.dot.n{background:#0f245c}
+.m{min-width:92px}.gr{width:100%;margin-top:8px;display:block}.lg{font-size:10.5px;color:#666;margin-top:3px}.lg i{display:inline-block;width:8px;height:8px;border-radius:2px;margin:0 3px 0 6px}
+.photo{max-width:1180px;margin:0 auto;padding:46px 20px 0;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.photo img{width:100%;border-radius:20px;box-shadow:0 20px 50px rgba(15,36,92,.18);aspect-ratio:3/2;object-fit:cover}
+.photo h2{font-size:28px;color:var(--nav);line-height:1.2;margin-bottom:12px}.photo p{color:#4a4f63;line-height:1.6;margin-bottom:16px}
+.pts div{display:flex;gap:12px;align-items:flex-start;margin:12px 0;font-size:14.5px;color:#2b3048}.pts .ic{width:22px;height:22px;color:var(--or);margin-top:1px}
+.box .bi{width:40px;height:40px;border-radius:12px;background:#eef1f9;color:var(--nav);display:flex;align-items:center;justify-content:center;margin-bottom:12px}.box .bi .ic{width:20px;height:20px}
+@media(max-width:900px){.photo{grid-template-columns:1fr;gap:20px;padding:30px 16px 0}.photo h2{font-size:22px}}
 </style></head><body>
 <header><div class="top"><img src="assets/logo.png" alt="NSIA Asset Management"><div class="tel">Une question ? <b>+225 27 20 33 08 90</b> · nsiaam@nsiaasset.com</div></div></header>
 <div class="hero"><div class="wrap">
@@ -83,32 +97,49 @@ footer{background:var(--nav);color:#b9c2de;font-size:12.5px;text-align:center;pa
 <h1>Votre épargne NSIA,<br><span>à portée de message.</span></h1>
 <p class="l">Valeur liquidative du jour, choix du fonds adapté à son projet, simulation de placement, rendez-vous avec un conseiller : l'épargnant obtient une réponse claire en quelques secondes, à toute heure, dans l'application qu'il utilise déjà.</p>
 <div class="caps" id="caps">
-<button class="cap" data-go="vl"><b>📈 Valeur liquidative</b><small>Les VL des fonds, à jour, en un message</small></button>
-<button class="cap" data-go="fonds"><b>🧭 Quel fonds pour moi ?</b><small>Selon l'horizon et le niveau de risque</small></button>
-<button class="cap" data-go="simu"><b>🧮 Simuler un placement</b><small>Versement initial, mensuel, durée</small></button>
-<button class="cap" data-go="rdv"><b>📅 Prendre rendez-vous</b><small>Créneaux proposés, ou « Autre »</small></button>
-<button class="cap" data-go="vocal"><b>🎙️ Note vocale</b><small>Comprise et traitée comme un message</small></button>
-<button class="cap" data-go="conseiller"><b>🤝 Parler à un conseiller</b><small>Passage de relais avec le dossier résumé</small></button>
+<button class="cap" data-go="vl"><span class="ci" data-i="vl"></span><b>Valeur liquidative</b><small>Les VL des fonds, à jour, en un message</small></button>
+<button class="cap" data-go="fonds"><span class="ci" data-i="fonds"></span><b>Quel fonds pour moi ?</b><small>Selon l'horizon et le niveau de risque</small></button>
+<button class="cap" data-go="simu"><span class="ci" data-i="simu"></span><b>Simuler un placement</b><small>Versement initial, mensuel, durée</small></button>
+<button class="cap" data-go="rdv"><span class="ci" data-i="rdv"></span><b>Prendre rendez-vous</b><small>Créneaux proposés, ou « Autre »</small></button>
+<button class="cap" data-go="vocal"><span class="ci" data-i="mic"></span><b>Note vocale</b><small>Comprise et traitée comme un message</small></button>
+<button class="cap" data-go="conseiller"><span class="ci" data-i="cons"></span><b>Parler à un conseiller</b><small>Passage de relais avec le dossier résumé</small></button>
 </div>
 <div class="side"><h3><i></i>Côté conseiller NSIA AM</h3><div id="journal"><div>Les demandes traitées et les dossiers transmis s'affichent ici en temps réel.</div></div></div>
 </div>
 <div class="phone"><div class="screen">
-<div class="wah"><div class="av"><img src="assets/logo.png" alt=""></div><div><b>NSIA Asset Management ✔</b><small id="st">en ligne</small></div></div>
+<div class="wah"><div class="av"><img src="assets/logo.png" alt=""></div><div><b>NSIA Asset Management <svg class="vf" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#25d366"/><path d="m7 12.5 3.2 3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small id="st">en ligne</small></div></div>
 <div class="chat" id="chat"></div>
-<div class="bar"><input id="in" placeholder="Écrivez votre message…" autocomplete="off"><button id="mic" title="Note vocale">🎙️</button><button id="send" title="Envoyer">➤</button></div>
+<div class="bar"><input id="in" placeholder="Écrivez votre message…" autocomplete="off"><button id="mic" title="Note vocale" data-i="mic"></button><button id="send" title="Envoyer" data-i="send"></button></div>
 </div></div>
 </div></div>
 
+<section class="photo"><img src="assets/epargnante.jpg" alt="Épargnante consultant son téléphone"><div><h2>L'épargnant pose sa question le soir, le week-end, quand il y pense.</h2><p>L'assistant répond dans WhatsApp, avec les données publiées par NSIA Asset Management, et passe la main au conseiller dès que la demande l'exige.</p><div class="pts"><div><span data-i="zap"></span>Réponse en quelques secondes, 24 h/24</div><div><span data-i="shield"></span>Aucune promesse de rendement : hypothèses affichées comme telles</div><div><span data-i="relay"></span>Relais vers le conseiller avec l'échange résumé</div></div></div></section>
 <section class="band"><h2>Ce que l'assistant change pour vos épargnants et vos équipes</h2><p class="s">Il répond aux questions courantes et prépare le travail du conseiller. Il ne remplace ni son conseil ni sa signature.</p>
 <div class="grid">
-<div class="box"><b>Réponse immédiate</b><p>VL, fonds, simulations et horaires : l'épargnant n'attend plus l'ouverture des bureaux pour une question simple.</p></div>
-<div class="box"><b>Orientation, pas de promesse</b><p>Le fonds proposé découle de l'horizon et du risque choisis ; les hypothèses de rendement sont affichées comme telles.</p></div>
-<div class="box"><b>Relais au bon moment</b><p>Dès qu'une demande dépasse l'information, le conseiller reçoit le résumé de l'échange : l'épargnant ne répète rien.</p></div>
-<div class="box"><b>Rendez-vous qualifiés</b><p>Objet, canal et créneau sont connus avant le rendez-vous, au siège, par téléphone ou en visio.</p></div>
+<div class="box"><span class="bi" data-i="clock"></span><b>Réponse immédiate</b><p>VL, fonds, simulations et horaires : l'épargnant n'attend plus l'ouverture des bureaux pour une question simple.</p></div>
+<div class="box"><span class="bi" data-i="fonds"></span><b>Orientation, pas de promesse</b><p>Le fonds proposé découle de l'horizon et du risque choisis ; les hypothèses de rendement sont affichées comme telles.</p></div>
+<div class="box"><span class="bi" data-i="relay"></span><b>Relais au bon moment</b><p>Dès qu'une demande dépasse l'information, le conseiller reçoit le résumé de l'échange : l'épargnant ne répète rien.</p></div>
+<div class="box"><span class="bi" data-i="rdv"></span><b>Rendez-vous qualifiés</b><p>Objet, canal et créneau sont connus avant le rendez-vous, au siège, par téléphone ou en visio.</p></div>
 </div></section>
 <footer>NSIA Asset Management · Immeuble NSIA Banque, 1er et 2e étages, 2 Plateaux Vallons, rue des Jardins, Abidjan<br>Les performances passées ne préjugent pas des performances futures. Les simulations reposent sur des hypothèses et n'engagent pas la société de gestion.</footer>
 
 <script>
+const IC={vl:'<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>',
+fonds:'<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
+simu:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M16 14v4M8 10h.01M12 10h.01M16 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/>',
+rdv:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+mic:'<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/>',
+cons:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+send:'<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+ok:'<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/>',
+pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+tag:'<path d="M12 2H2v10l9.29 9.29a1 1 0 0 0 1.41 0l8.59-8.59a1 1 0 0 0 0-1.41Z"/><circle cx="7" cy="7" r="1.5"/>',
+bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+zap:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-4 3-4-0v7c0 6 8 10 8 10z"/>',
+relay:'<path d="m16 3 4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/>',chart:'<path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/>'};
+const I=(k,c)=>'<svg class="ic '+(c||'')+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+IC[k]+'</svg>';
 const C=document.getElementById('chat'),J=document.getElementById('journal'),IN=document.getElementById('in');
 const T=()=>{const d=new Date();return d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})};
 const W=ms=>new Promise(r=>setTimeout(r,ms));
@@ -116,70 +147,70 @@ let wait=null,ctx={},busy=false;const AUTO=location.search.includes('auto=1');
 const fmt=n=>Math.round(n).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' FCFA';
 function sc(){C.scrollTop=C.scrollHeight}
 function add(cls,html){clearQR();const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html+'<span class="h">'+T()+(cls=='u'?' ✓✓':'')+'</span>';C.appendChild(d);sc();return d}
-function sys(t){const d=document.createElement('div');d.className='sys';d.textContent=t;C.appendChild(d);sc()}
+function sys(t){const d=document.createElement('div');d.className='sys';d.innerHTML=t;C.appendChild(d);sc()}
 function log(t){const d=document.createElement('div');d.innerHTML='<em>'+T()+'</em> · '+t;J.prepend(d)}
 async function bot(html,delay){const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';C.appendChild(t);sc();document.getElementById('st').textContent='écrit…';await W(AUTO?60:(delay||700));t.remove();document.getElementById('st').textContent='en ligne';return add('b',html)}
 function clearQR(){C.querySelectorAll('.qr').forEach(q=>q.remove())}
 function qr(list,cb){const d=document.createElement('div');d.className='qr';list.forEach(l=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{add('u',l);cb(l)};d.appendChild(b)});C.appendChild(d);sc()}
-const MENU=['📈 VL du jour','🧭 Choisir un fonds','🧮 Simuler','📅 Rendez-vous','🤝 Un conseiller'];
+const MENU=['VL du jour','Choisir un fonds','Simuler','Rendez-vous','Un conseiller'];
 async function menu(txt){await bot(txt||'Que puis-je faire d\'autre pour vous ?',500);qr(MENU,route)}
 function route(l){if(/VL/.test(l))return vl();if(/fonds/i.test(l))return fonds();if(/Simul/.test(l))return simu();if(/Rendez/.test(l))return rdv();if(/conseiller/i.test(l))return conseiller()}
-async function accueil(){C.innerHTML='';sys('Aujourd\'hui');sys('🔒 Les messages sont chiffrés de bout en bout');
-await bot('Bonjour 👋 Bienvenue chez <b>NSIA Asset Management</b>.\nJe suis votre assistant épargne, disponible 24 h/24. Je peux vous donner les valeurs liquidatives, vous orienter vers un fonds, simuler un placement ou vous mettre en relation avec un conseiller.\n\nVous pouvez aussi m\'envoyer une note vocale 🎙️',400);qr(MENU,route)}
+async function accueil(){C.innerHTML='';sys('Aujourd\'hui');sys(I('lock','s')+' Les messages sont chiffrés de bout en bout');
+await bot('Bonjour, bienvenue chez <b>NSIA Asset Management</b>.\nJe suis votre assistant épargne, disponible 24 h/24. Je peux vous donner les valeurs liquidatives, vous orienter vers un fonds, simuler un placement ou vous mettre en relation avec un conseiller.\n\nVous pouvez aussi m\'envoyer une note vocale.',400);qr(MENU,route)}
 // VL
 const FONDS=[['NSIA Fonds Diversifié','Diversifié','8 333,62','+15,82 %'],['Aurore Opportunités','Actions','12 550,40','+36,45 %'],['Aurore Sécurité','Obligataire','6 923,18','+7,28 %'],['Aurore Monetaris','Monétaire','6 240,51','+6,07 %'],['Aurore Obligations Souveraines','Obligataire','11 581,03','+6,32 %'],['Tawfir Halal','Finance islamique','6 760,35','+14,70 %']];
 async function vl(){
-await bot('📈 <b>Valeurs liquidatives</b> · arrêtées au vendredi 11 décembre 2026\n<table><tr><td><small style="color:#888">Fonds</small></td><td><small style="color:#888">VL (FCFA) · 1 an</small></td></tr>'+FONDS.map(f=>'<tr><td>'+f[0]+'<br><small style="color:#888">'+f[1]+'</small></td><td>'+f[2]+'<br><small style="color:#2a8a4a">'+f[3]+'</small></td></tr>').join('')+'</table><span class="note">Valeurs publiées au Bulletin officiel de la cote. Les performances passées ne préjugent pas des performances futures.</span>',900);
+await bot('<span class="tt">'+I('vl')+'Valeurs liquidatives</span> · arrêtées au vendredi 11 décembre 2026\n<table><tr><td><small style="color:#888">Fonds</small></td><td><small style="color:#888">VL (FCFA) · 1 an</small></td></tr>'+FONDS.map(f=>'<tr><td>'+f[0]+'<br><small style="color:#888">'+f[1]+'</small></td><td>'+f[2]+'<br><small style="color:#2a8a4a">'+f[3]+'</small></td></tr>').join('')+'</table><span class="note">Valeurs publiées au Bulletin officiel de la cote. Les performances passées ne préjugent pas des performances futures.</span>',900);
 log('VL demandées · réponse automatique');
 await bot('Souhaitez-vous recevoir les valeurs liquidatives chaque semaine sur WhatsApp ?',500);
-qr(['🔔 Chaque semaine','🧭 Choisir un fonds','↩️ Menu'],async l=>{if(/semaine/.test(l)){await bot('C\'est noté ✅ Vous recevrez les valeurs liquidatives chaque lundi matin. Répondez STOP à tout moment pour arrêter.');log('Abonnement VL hebdomadaire');menu()}else route(l)||menu()})}
+qr(['Chaque semaine','Choisir un fonds','Menu'],async l=>{if(/semaine/.test(l)){await bot(''+I('ok','g')+' C\'est noté. Vous recevrez les valeurs liquidatives chaque lundi matin. Répondez STOP à tout moment pour arrêter.');log('Abonnement VL hebdomadaire');menu()}else route(l)||menu()})}
 // fonds
 async function fonds(pre){ctx={};if(pre){ctx.h=pre;return risque()}
-await bot('🧭 Deux questions pour vous orienter.\n\n<b>1/2 · Dans combien de temps aurez-vous besoin de cet argent ?</b>');
+await bot('<span class="tt">'+I('fonds')+'Votre fonds en deux questions</span>Deux questions pour vous orienter.\n\n<b>1/2 · Dans combien de temps aurez-vous besoin de cet argent ?</b>');
 qr(['Moins d\'1 an','1 à 3 ans','3 à 5 ans','Plus de 5 ans'],l=>{ctx.h=l;risque()})}
-async function risque(){await bot('<b>2/2 · Face aux variations de valeur, vous êtes plutôt…</b>\n\n🟢 <b>Prudent</b> : je veux limiter les baisses\n🟡 <b>Équilibré</b> : j\'accepte quelques variations\n🔴 <b>Dynamique</b> : je vise plus de rendement, j\'accepte plus de risque\n☪️ Je souhaite un placement conforme à la finance islamique');
-qr(['🟢 Prudent','🟡 Équilibré','🔴 Dynamique','☪️ Finance islamique'],l=>{ctx.r=l;reco()})}
+async function risque(){await bot('<b>2/2 · Face aux variations de valeur, vous êtes plutôt…</b>\n\n<i class="dot v"></i><b>Prudent</b> : je veux limiter les baisses\n<i class="dot o"></i><b>Équilibré</b> : j\'accepte quelques variations\n<i class="dot r"></i><b>Dynamique</b> : je vise plus de rendement, j\'accepte plus de risque\n<i class="dot n"></i>Je souhaite un placement conforme à la finance islamique');
+qr(['Prudent','Équilibré','Dynamique','Finance islamique'],l=>{ctx.r=l;reco()})}
 async function reco(){let f,why;const h=ctx.h,r=ctx.r;
 if(/islam/.test(r)){f='FCP Tawfir Halal';why='il investit exclusivement dans des produits financiers conformes aux préceptes de la finance islamique.'}
 else if(/Moins/.test(h)){f='FCP Aurore Monetaris';why='fonds monétaire aux investissements sécurisés, à faible niveau de risque, pensé pour une période moyenne de 6 mois.'}
 else if(/Prudent/.test(r)){f=/Plus|3 à 5/.test(h)?'FCP Aurore Obligations Souveraines':'Aurore Sécurité FCP';why=/Souv/.test(f)?'il investit uniquement dans des obligations d\'État.':'fonds sécurisé, constitué en majorité d\'obligations, conçu pour les personnes qui veulent éviter le risque.'}
 else if(/Dynamique/.test(r)&&!/1 à 3/.test(h)){f='Aurore Opportunités FCP';why='fonds actions à haut potentiel de rendement, avec un niveau de risque élevé : adapté à un horizon long.'}
 else{f='NSIA Fonds Diversifié FCP';why='il combine actions et obligations pour rechercher la rentabilité avec un risque maîtrisé. Performance publiée pour 2024 : <b>+9,95 %</b> ; sur un an au 11/12/2026 : <b>+15,82 %</b>.'}
-ctx.f=f;log('Orientation fonds · '+h+' · '+r.replace(/^\S+ /,'')+' → '+f);
-await bot('Pour un horizon <b>'+h.toLowerCase()+'</b> et un profil <b>'+r.replace(/^\S+ /,'').toLowerCase()+'</b>, le fonds qui correspond le mieux est :<div class="card"><b>'+f+'</b><br>'+why+'</div><span class="note">Orientation donnée à titre d\'information. Un conseiller la confirme avec vous avant toute souscription. Les performances passées ne préjugent pas des performances futures.</span>',1000);
-qr(['🧮 Simuler ce fonds','📅 Rendez-vous','↩️ Menu'],l=>{if(/Simul/.test(l))simu();else if(/Rendez/.test(l))rdv();else menu()})}
+ctx.f=f;log('Orientation fonds · '+h+' · '+r+' → '+f);
+await bot('Pour un horizon <b>'+h.toLowerCase()+'</b> et un profil <b>'+r.toLowerCase()+'</b>, le fonds qui correspond le mieux est :<div class="card"><b>'+f+'</b><br>'+why+'</div><span class="note">Orientation donnée à titre d\'information. Un conseiller la confirme avec vous avant toute souscription. Les performances passées ne préjugent pas des performances futures.</span>',1000);
+qr(['Simuler ce fonds','Rendez-vous','Menu'],l=>{if(/Simul/.test(l))simu();else if(/Rendez/.test(l))rdv();else menu()})}
 // simulation
-async function simu(){ctx.s={};await bot('🧮 <b>Simulation de placement</b>\nQuel montant souhaitez-vous placer au départ ?');
+async function simu(){ctx.s={};await bot('<span class="tt">'+I('simu')+'Simulation de placement</span>Quel montant souhaitez-vous placer au départ ?');
 qr(['500 000 FCFA','1 000 000 FCFA','5 000 000 FCFA','Autre montant'],async l=>{if(/Autre/.test(l)){await bot('Écrivez le montant en FCFA (par exemple 2 500 000).');wait=v=>{const n=parseInt(v.replace(/\D/g,''));if(!n){bot('Je n\'ai pas compris le montant, pouvez-vous l\'écrire en chiffres ?');return true}ctx.s.i=n;mens()}}else{ctx.s.i=parseInt(l.replace(/\D/g,''));mens()}})}
 async function mens(){await bot('Et chaque mois, voulez-vous ajouter un versement ?');qr(['Non','25 000 FCFA','50 000 FCFA','100 000 FCFA'],l=>{ctx.s.m=parseInt(l.replace(/\D/g,''))||0;duree()})}
 async function duree(){await bot('Sur combien de temps ?');qr(['3 ans','5 ans','10 ans'],l=>{ctx.s.n=parseInt(l);taux()})}
 async function taux(){await bot('Dernière étape : quelle <b>hypothèse de rendement annuel</b> retenir pour le calcul ? Ce n\'est pas une promesse : c\'est vous qui la fixez pour vous faire une idée.');qr(['4 %','6 %','8 %'],l=>{ctx.s.t=parseInt(l)/100;calc()})}
 async function calc(){const {i,m,n,t}=ctx.s;const rm=Math.pow(1+t,1/12)-1;let v=i;for(let k=0;k<n*12;k++)v=v*(1+rm)+m;const verse=i+m*12*n;
 log('Simulation · '+fmt(i)+' + '+fmt(m)+'/mois · '+n+' ans · hyp. '+t*100+' %');
-await bot('📊 <b>Votre simulation</b><div class="card">Versé au total : <b>'+fmt(verse)+'</b><br>Valeur estimée dans '+n+' ans :<br><span class="big">'+fmt(v)+'</span><br>Gain estimé : <b>'+fmt(v-verse)+'</b></div><span class="note">Calcul sur une hypothèse de '+t*100+' % par an, capitalisée chaque mois, hors frais et fiscalité. La valeur d\'un FCP varie à la hausse comme à la baisse ; ce résultat n\'est pas garanti.</span>',1100);
-qr(['📅 En parler à un conseiller','🔁 Refaire','↩️ Menu'],l=>{if(/conseiller/.test(l))rdv();else if(/Refaire/.test(l))simu();else menu()})}
+await bot('<span class="tt">'+I('chart')+'Votre simulation</span><div class="card">Versé au total : <b>'+fmt(verse)+'</b><br>Valeur estimée dans '+n+' ans :<br><span class="big">'+fmt(v)+'</span><br>Gain estimé : <b>'+fmt(v-verse)+'</b>'+graph(i,m,n,t)+'</div><span class="note">Calcul sur une hypothèse de '+t*100+' % par an, capitalisée chaque mois, hors frais et fiscalité. La valeur d\'un FCP varie à la hausse comme à la baisse ; ce résultat n\'est pas garanti.</span>',1100);
+qr(['En parler à un conseiller','Refaire','Menu'],l=>{if(/conseiller/.test(l))rdv();else if(/Refaire/.test(l))simu();else menu()})}
 // rdv
 function creneaux(){const out=[];let d=new Date();const H=['09:30','11:00','15:00'];while(out.length<3){d.setDate(d.getDate()+1);if(d.getDay()==0||d.getDay()==6)continue;out.push(d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'}).replace('.','')+' · '+H[out.length])}return out}
-async function rdv(){ctx.rv={};await bot('📅 Avec plaisir. Comment préférez-vous échanger avec votre conseiller ?');
-qr(['🏢 Au siège (2 Plateaux)','📞 Par téléphone','💻 En visio'],async l=>{ctx.rv.c=l.replace(/^\S+ /,'');await bot('Voici les prochains créneaux disponibles :');qr([...creneaux(),'🗓️ Autre'],async s=>{if(/Autre/.test(s)){await bot('Indiquez-moi le jour et l\'heure qui vous conviennent (par exemple « jeudi après 16 h »).');wait=v=>{ctx.rv.s=v;objet()}}else{ctx.rv.s=s;objet()}})})}
+async function rdv(){ctx.rv={};await bot('Avec plaisir. Comment préférez-vous échanger avec votre conseiller ?');
+qr(['Au siège (2 Plateaux)','Par téléphone','En visio'],async l=>{ctx.rv.c=l;await bot('Voici les prochains créneaux disponibles :');qr([...creneaux(),'Autre'],async s=>{if(/Autre/.test(s)){await bot('Indiquez-moi le jour et l\'heure qui vous conviennent (par exemple « jeudi après 16 h »).');wait=v=>{ctx.rv.s=v;objet()}}else{ctx.rv.s=s;objet()}})})}
 async function objet(){await bot('Quel est l\'objet du rendez-vous ?');qr(['Première souscription','Versement complémentaire','Rachat de parts','Autre question'],async o=>{ctx.rv.o=o;
-await bot('✅ <b>Demande de rendez-vous enregistrée</b><div class="card">📌 '+ctx.rv.o+'<br>🗓️ '+ctx.rv.s+'<br>📍 '+ctx.rv.c+'</div>Un conseiller NSIA Asset Management vous confirme ce créneau par message. Vous recevrez un rappel la veille.',900);
-log('📅 RDV à confirmer · '+ctx.rv.o+' · '+ctx.rv.s+' · '+ctx.rv.c);menu('Autre chose en attendant ?')})}
+await bot('<span class="tt g">'+I('ok')+'Demande de rendez-vous enregistrée</span><div class="card rows"><div>'+I('tag')+ctx.rv.o+'</div><div>'+I('clock')+ctx.rv.s+'</div><div>'+I('pin')+ctx.rv.c+'</div></div>Un conseiller NSIA Asset Management vous confirme ce créneau par message. Vous recevrez un rappel la veille.',900);
+log('RDV à confirmer · '+ctx.rv.o+' · '+ctx.rv.s+' · '+ctx.rv.c);menu('Autre chose en attendant ?')})}
 // conseiller
-async function conseiller(motif){await bot('🤝 Je transmets votre demande à un conseiller. Pour qu\'il vous réponde sans vous faire répéter, voici le résumé que je lui envoie :<div class="card">'+(motif||'Demande d\'échange avec un conseiller')+(ctx.f?'<br>Fonds évoqué : '+ctx.f:'')+(ctx.s&&ctx.s.i?'<br>Simulation : '+fmt(ctx.s.i)+(ctx.s.m?' + '+fmt(ctx.s.m)+'/mois':'')+' sur '+ctx.s.n+' ans':'')+'</div>',900);
-log('🔴 <b>Dossier transmis au conseiller</b> · '+(motif||'demande de contact')+(ctx.f?' · '+ctx.f:''));
+async function conseiller(motif){await bot('Je transmets votre demande à un conseiller. Pour qu\'il vous réponde sans vous faire répéter, voici le résumé que je lui envoie :<div class="card">'+(motif||'Demande d\'échange avec un conseiller')+(ctx.f?'<br>Fonds évoqué : '+ctx.f:'')+(ctx.s&&ctx.s.i?'<br>Simulation : '+fmt(ctx.s.i)+(ctx.s.m?' + '+fmt(ctx.s.m)+'/mois':'')+' sur '+ctx.s.n+' ans':'')+'</div>',900);
+log('<b>Dossier transmis au conseiller</b> · '+(motif||'demande de contact')+(ctx.f?' · '+ctx.f:''));
 sys('Un conseiller a rejoint la conversation');await W(AUTO?60:1400);
 add('c','<span class="who">Conseiller · NSIA Asset Management</span>Bonjour, j\'ai bien votre résumé et je prends le relais. Je vous propose de regarder ensemble votre projet : êtes-vous disponible maintenant pour un court appel ?');
-qr(['Oui, appelez-moi','Plutôt par message','↩️ Menu'],async l=>{if(/Menu/.test(l))return menu();add('c','<span class="who">Conseiller · NSIA Asset Management</span>'+(/appel/.test(l)?'Très bien, je vous appelle sur ce numéro dans quelques minutes.':'Parfait, je reste sur WhatsApp. Pouvez-vous me préciser votre projet ?'));log('Conseiller en relais · '+l)})}
+qr(['Oui, appelez-moi','Plutôt par message','Menu'],async l=>{if(/Menu/.test(l))return menu();add('c','<span class="who">Conseiller · NSIA Asset Management</span>'+(/appel/.test(l)?'Très bien, je vous appelle sur ce numéro dans quelques minutes.':'Parfait, je reste sur WhatsApp. Pouvez-vous me préciser votre projet ?'));log('Conseiller en relais · '+l)})}
 // vocal
-async function vocal(){const d=add('u','<div class="voice"><span class="pl">▶</span><span class="wv"></span><small>0:09</small></div>');log('🎙️ Note vocale reçue · transcrite');
-await bot('🎙️ <i>J\'ai bien écouté votre message :</i>\n« Bonsoir, je veux placer l\'argent pour les études de ma fille, elle entre à l\'université dans quatre ans. Je ne veux pas prendre trop de risque. »',1300);
-await bot('Un projet d\'études dans 4 ans, avec un risque limité : je vous oriente tout de suite.',600);ctx={h:'3 à 5 ans',r:'🟢 Prudent'};reco()}
+async function vocal(){const d=add('u','<div class="voice"><span class="pl"><svg viewBox="0 0 24 24" width="12"><path d="M7 4v16l13-8z" fill="#fff"/></svg></span><span class="wv"></span><small>0:09</small></div>');log('Note vocale reçue · transcrite');
+await bot('<i>J\'ai bien écouté votre message :</i>\n« Bonsoir, je veux placer l\'argent pour les études de ma fille, elle entre à l\'université dans quatre ans. Je ne veux pas prendre trop de risque. »',1300);
+await bot('Un projet d\'études dans 4 ans, avec un risque limité : je vous oriente tout de suite.',600);ctx={h:'3 à 5 ans',r:'Prudent'};reco()}
 // saisie libre
 async function libre(v){if(wait){const w=wait;wait=null;if(w(v)===true)wait=w;return}
 const s=v.toLowerCase();if(/vl|valeur|liquid/.test(s))return vl();if(/simul|combien.*gagn|placer/.test(s))return simu();if(/rdv|rendez|rencontr/.test(s))return rdv();
 if(/conseill|humain|parler|réclam|reclam|rachat|probl/.test(s))return conseiller('Message de l\'épargnant : « '+v+' »');if(/fonds|risque|choisir/.test(s))return fonds();
-if(/bonjour|bonsoir|salut/.test(s))return menu('Bonjour 😊 Que puis-je faire pour vous ?');
+if(/bonjour|bonsoir|salut/.test(s))return menu('Bonjour, que puis-je faire pour vous ?');
 await bot('Je préfère ne pas vous répondre approximativement sur ce point. Je peux le transmettre à un conseiller, ou vous aider sur l\'un de ces sujets :');qr([...MENU],route)}
 function go(k){if(busy)return;document.querySelectorAll('.cap').forEach(c=>c.classList.toggle('on',c.dataset.go==k));
 const m={vl:['VL du jour',vl],fonds:['Je veux choisir un fonds',()=>fonds()],simu:['Je veux simuler un placement',simu],rdv:['Je voudrais un rendez-vous',rdv],conseiller:['Je souhaite parler à un conseiller',()=>conseiller()]};
@@ -188,5 +219,9 @@ document.querySelectorAll('.cap').forEach(c=>c.onclick=()=>{go(c.dataset.go);if(
 const snd=()=>{const v=IN.value.trim();if(!v)return;IN.value='';add('u',v.replace(/</g,'&lt;'));libre(v)};
 document.getElementById('send').onclick=snd;IN.onkeydown=e=>{if(e.key=='Enter')snd()};
 const mic=document.getElementById('mic');mic.onclick=async()=>{mic.classList.add('rec');document.getElementById('st').textContent='enregistrement…';await W(AUTO?50:1500);mic.classList.remove('rec');vocal()};
+function graph(i,m,n,t){const rm=Math.pow(1+t,1/12)-1;let v=i,pts=[];for(let y=1;y<=n;y++){for(let k=0;k<12;k++)v=v*(1+rm)+m;pts.push([i+m*12*y,v])}
+const mx=pts[pts.length-1][1],W=250,H=86,bw=Math.min(26,(W-10)/n-6);let g='';pts.forEach((p,k)=>{const x=6+k*((W-10)/n),h1=p[0]/mx*(H-14),h2=p[1]/mx*(H-14);g+='<rect x="'+x+'" y="'+(H-h2)+'" width="'+bw+'" height="'+(h2-h1)+'" rx="2" fill="#d49e0a"/><rect x="'+x+'" y="'+(H-h1)+'" width="'+bw+'" height="'+h1+'" rx="2" fill="#0f245c"/>'});
+return '<svg class="gr" viewBox="0 0 '+W+' '+(H+2)+'">'+g+'</svg><div class="lg"><i style="background:#0f245c"></i>Versé <i style="background:#d49e0a"></i>Gain estimé · année 1 à '+n+'</div>'}
+document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=I(e.dataset.i));
 accueil();
 </script></body></html>
